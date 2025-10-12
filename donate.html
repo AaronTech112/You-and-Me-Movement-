@@ -60,7 +60,7 @@
         <div class="card border-0 shadow-sm p-4">
           <h5 class="fw-bold mb-3">Donation Amount</h5>
           <div class="d-flex flex-wrap gap-2 mb-3">
-            <button class="btn btn-outline-primary donate-amt" data-amt="1">£1</button>
+            <button class="btn btn-outline-primary donate-amt" data-amt="10">£10</button>
             <button class="btn btn-outline-primary donate-amt" data-amt="20">£20</button>
             <button class="btn btn-outline-primary donate-amt" data-amt="50">£50</button>
             <button class="btn btn-outline-primary donate-amt" data-amt="100">£100</button>
@@ -75,6 +75,13 @@
             <label class="btn btn-outline-secondary" for="once">One‑time</label>
             <input type="radio" class="btn-check" name="freq" id="monthly">
             <label class="btn btn-outline-secondary" for="monthly">Monthly</label>
+          </div>
+          <h6 class="fw-bold">Donation Reason</h6>
+          <div class="btn-group mb-3" role="group">
+            <input type="radio" class="btn-check" name="reason" id="general" checked>
+            <label class="btn btn-outline-secondary" for="general">General</label>
+            <input type="radio" class="btn-check" name="reason" id="scholarships">
+            <label class="btn btn-outline-secondary" for="scholarships">Scholarships</label>
           </div>
           <div class="alert alert-warning small">Demo only — integrate Stripe/PayPal later.</div>
           <button class="btn btn-primary btn-lg w-100" onclick="fakeCheckout()">Proceed to Checkout</button>
